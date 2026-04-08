@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bingo Buro</title>
+
+  <meta name="description" content="Bingo Buro à Saint-François en Guadeloupe : papeterie, épicerie et services administratifs. Ouvert du lundi au vendredi. Contact rapide via WhatsApp.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/index.css"> <!-- ou index.css si tu préfères -->
+  
+</head>
+
+<body>
+
+
+
+<div id="sideMenu" class="side-menu">
+  <a onclick="toggleMenu()">✕</a>
+  <a href="index.html">Accueil</a>
+  <a href="papeterie.html">Papeterie</a>
+  <a href="administratif.html">Administratif</a>
+  <a href="epicerie.html">Épicerie</a>
+</div>
+
+<header>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <div class="header-center">
+    <a href="index.html" class="logo-center">
+      <img src="images/logo.png" alt="Bingo Buro">
+    </a>
+
+    <div class="header-text">
+      <h1>Bingo Buro</h1>
+      <p class="seo-text">
+      Papeterie, épicerie et services administratifs à Saint-François en Guadeloupe
+      </p>
+      <p style="display:none;">
+      liste scolaire Guadeloupe, fournitures scolaires Saint-François, papeterie rentrée scolaire, préparation liste école maternelle collège
+      </p>
+      <p>Services & Épicerie de proximité</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section style="display:flex; flex-direction:column; gap:16px; margin-bottom:25px;">
+
+<section class="service-ecole">
+  <h2>🎒 Dépôt de listes scolaires</h2>
+  <p>
+    De la maternelle jusqu'au collège, Bingo Buro prépare toute la liste scolaire pour vous.
+    Vous n’avez plus rien à chercher : vous passez simplement récupérer votre commande en magasin.
+  </p>
+  <a href="https://wa.me/590690301536?text=Bonjour, je souhaite faire préparer une liste scolaire" class="btn-ecole">
+    📩 Faire préparer ma liste
+  </a>
+</section>
+
+  <a href="papeterie.html" class="home-card papeterie">
+📚 Papeterie
+<p>Fournitures scolaires et bureau</p>
+</a>
+
+<a href="administratif.html" class="home-card administratif">
+📄 Administratif
+<p>Aide pour vos démarches</p>
+</a>
+
+<a href="epicerie.html" class="home-card epicerie">
+🛒 Épicerie
+<p>Produits essentiels du quotidien</p>
+</a>
+
+</section>
+<section class="contact-grid">
+  <div>
+    <h3>📍 Adresse</h3>
+    <p>4 Rue du collège Alexandre Macal, Saint-François, Guadeloupe</p>
+  </div>
+  <div>
+    <h3>📞 Téléphone</h3>
+    <p><a href="tel:+590690301536">0690 30 15 36</a></p>
+  </div>
+  <div>
+    <h3>✉️ Email</h3>
+    <p><a href="mailto:bingoburo@orange.fr">bingoburo@orange.fr</a></p>
+  </div>
+  <div>
+    <h3>📱 Instagram</h3>
+    <p><a href="https://instagram.com/bingoburo" target="_blank">@bingoburo</a></p>
+  </div>
+  <div>
+    <h3>🕒 Horaires</h3>
+    <p>Lun-Ven : 8h-14h<br>Mer : 8h-12h</p>
+  </div>
+</section>
+</main>
+
+<a href="https://wa.me/590690301536" class="whatsapp">💬</a>
+
+<footer>© 2026 BINGO BURO</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
